@@ -1,0 +1,75 @@
+name,defineName,chemical formula,中文
+antimony trisulfide,material,,
+arsenic-sulfide,material,As-S,砷-硫
+As3S4,material,As3S4,四硫化三砷
+bismuth,material,Bi,铋
+bismuth selenide,material,Bi2Se3,硒化铋
+cadmium selenide,material,,
+cadmium sulfide,material,CdS,硫化镉
+cadmium sulfide/cadmium selenide,material,,
+cadmium sulfide/silver,material,CdS/Ag,硫化镉/银
+cadmium telluride,material,CdTe,碲化镉
+calcium carbonate,material,CaCO3,碳酸钙
+CdS1-xSex,material,CdS1-xSex,
+CdSxSe1-x,material,CdSxSe1-x,
+Tricobalt tetraoxide,material,,
+copper,material,Cu,铜
+copper oxide,material,CuO,氧化铜
+copper selenide,material,CuSe,硒化铜 
+copper sulfide,material,CuS,硫化铜
+copper/copper oxide,material,Cu/CuO,铜/氧化铜
+Cu2-xSe,material,Cu2-xSe,
+Fe3(PO4)2xH2O,material,,
+ferroferric oxide,material,Fe3O4,四氧化三铁
+ferrihydrite,material,,水铁矿
+ferrite,material,,铁氧体
+ferrous material,material,,亚铁材料
+gold,material,Au,金
+gold-silver,material,Au-Ag,金-银 核-壳
+gold-palladium,material,Au-Pd,金-钯 核-壳
+hematite,material,,
+iron hydroxide oxide,material,FeOOH,羟基氧化铁
+iron oxides,material,,铁氧化物
+iron sulfide,material,FeS,硫化亚铁
+iron sulphide,material,,
+lead,material,Pb,铅
+lead sulfide,material,,
+mackinawite,material,,
+maghemite,material,γ-Fe2O3,磁赤铁矿(γ-三氧化二铁)
+magnesium oxide,material,MgO,氧化锰
+magnetic nanoparticles,material,,磁性纳米粒子
+Magnetite,material,,
+magnetite,material,Fe3O4,磁铁矿(四氧化三铁)
+magnetosomes,material,,磁小体
+manganese dioxide,material,MnO2,二氧化锰
+manganese oxide,material,,
+mercuric sulfide,material,HgS,硫化汞
+molybdenum,material,Mo,钼
+palladium,material,Pd,钯
+palladium/silver,material,Pd/Ag,钯/银
+peg-sh-modified gold,material,Au-PEG-SH ,PEG-SH修饰的金
+platinum,material,Pt,铂
+palladium/platinum,material,,
+rhodochrosite,material,,菱锰矿
+Diantimony trioxide,material,,
+Se8-xSx,material,Se8-xSx,
+selenium,material,Se,硒
+silicon/silica,material,Si/SiO2,硅/二氧化硅
+silver,material,Ag,银
+silver-sulfide,material,,
+silver/reduced graphene oxide,material,Ag/RGO,银/还原氧化石墨烯
+stannic oxide,material,SnO2,二氧化锡
+tellurium,material,Te,碲
+titanium dioxide,material,TiO2,二氧化钛
+uraninite,material,UO2,二氧化铀
+zinc oxide,material,ZnO,氧化锌
+zinc selenide,material,ZnSe,硒化锌
+zinc sulfide,material,ZnS,硫化锌
+Zn-substituted magnetite,material,,
+gold/magnetic iron oxide,material,,
+platinum/copper,material,,
+Cd4HgS5,material,,
+gold/selenium,material,,
+palladium/ruthenium,material,,
+platinum/silver,material,,
+Ag2Se,material,,

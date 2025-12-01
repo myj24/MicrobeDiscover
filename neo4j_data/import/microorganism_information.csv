@@ -1,0 +1,317 @@
+name,doi,defineName,habitat,microbial_information,mechanism,year,level
+Bacillus licheniformis KK2,10.1007/978-1-61779-953-2_3,microorganism,,,,2012,strain
+Bacillus megatherium D01,10.1007/s11051-008-9378-z,microorganism,soil of mining areas,,,2009,strain
+Bacillus arsenicoselenatis (strain E1H),10.1007/s002030050673,microorganism,"anoxic muds of Mono Lake, California, an alkaline, hypersaline, arsenic-rich water body",,,1998,strain
+Bacillus selenitireducens (strain MLS10),10.1007/s002030050673,microorganism,"anoxic muds of Mono Lake, California, an alkaline, hypersaline, arsenic-rich water body",,,1998,strain
+Bacillus selenitireducens (strain MLS10),10.1128/AEM.70.1.52-60.2004,microorganism,Mono Lake in California,,,2004,strain
+Selenihalanaerobacter shriftii (strain DSSE1),10.1128/AEM.70.1.52-60.2004,microorganism,Dead Sea,,,2004,strain
+ulfurospirillum barnesii (strain SES3),10.1128/AEM.70.1.52-60.2004,microorganism,drainage slough in Nevada,,,2004,strain
+Bacillus subtilis 168,10.1128/jb.141.2.876-887.1980,microorganism,,,,1980,strain
+Bacillus subtilis 168,10.1016/0016-7037(94)90355-7,microorganism,,,,1994,strain
+Brevibacterium casei SRKP2 ,10.1016/j.enzmictec.2011.01.005,microorganism,dairy waste,,,2011,strain
+Caldicellulosiruptor changbaiensis CBS-ZT ,10.1039/C8TB00549D,microorganism,"Changbai Mountain, PR China",,,Publication year not found,strain
+Clostridium thernoaceticum ATCC 3907,10.1128/aem.59.1.7-14.1993,microorganism,,,,1993,strain
+Cupriavidus metallidurans CH34,10.1073/pnas.0904583106,microorganism,,,,2009,strain
+Cupriavidus necator H16,10.1002/bit.22801,microorganism,,,hydrogenase,2010,strain
+Cylindrocladium floridanum ATCC 42971,10.1007/s11274-013-1379-0,microorganism,,,,2013,strain
+Desulfovibrio desulfuricans ATCC 29577,10.1016/j.nbt.2022.11.001,microorganism,,,formate dehydrogenases (FDH) or hydrogenases,2022,strain
+Desulfovibrio desulfuricans NCIMB 8307,https://doi.org/10.1002/bit.21688,microorganism,,,hydrogenases,2008,strain
+Desulfovibrio desulfuricans NCIMB 8307,10.1002/bit.10369,microorganism,,,formate dehydrogenase,2002,strain
+Desulfovibrio ferrophilus IS5,10.1016/j.nbt.2022.11.001,microorganism,,,formate dehydrogenases (FDH) or hydrogenases,2022,strain
+Desulfuromonas vulgaris ATCC 35115,10.1128/AEM.67.7.3275-3279.2001,microorganism,,,,2001,strain
+Escherichia coli ABLE C,10.1016/j.chembiol.2004.08.022,microorganism,,,,2004,strain
+Escherichia coli CD-2,10.1016/j.jhazmat.2020.124485,microorganism,"disposal site of a textile-dyeing industry located in Haicheng, China",,,2021,strain
+Escherichia coli K12,10.1016/j.actbio.2010.03.030,microorganism,,,bacteria-secreted proteins,2010,strain
+Escherichia coli MTCC 40,10.1016/j.matchemphys.2015.12.017,microorganism,,,,2016,strain
+Escherichia coli CMCC 44102,10.1016/j.enzmictec.2016.09.017,microorganism,,,,2017,strain
+Escherichia coli MC4100,10.1007/s10529-016-2183-3,microorganism,,, [NiFe] hydrogenases,2016,strain
+Escherichia coli MC4100,10.1099/mic.0.036681-0,microorganism,,, [NiFe] hydrogenases,2010,strain
+Fusarium oxysporum 07 SD ,10.1186/1477-3155-3-8,microorganism,,,nitrate-dependent reductase and a shuttle quinone extracellular process,2005,strain
+Fusarium oxysporum 534,10.1186/1477-3155-3-8,microorganism,,,nitrate-dependent reductase and a shuttle quinone extracellular process,2005,strain
+Fusarium oxysporum 9114,10.1186/1477-3155-3-8,microorganism,,,nitrate-dependent reductase and a shuttle quinone extracellular process,2005,strain
+Fusarium oxysporum 91248,10.1186/1477-3155-3-8,microorganism,,,nitrate-dependent reductase and a shuttle quinone extracellular process,2005,strain
+Fusarium oxysporum F2A,10.3906/biy-1710-2,microorganism,,,,2018,strain
+Fusarium oxysporum O6 SD,10.1186/1477-3155-3-8,microorganism,,,nitrate-dependent reductase and a shuttle quinone extracellular process,2005,strain
+Geobacter sulfurreducens ATCC 51573,10.1128/AEM.67.7.3275-3279.2002,microorganism,,,,Error fetching data,strain
+Geovibrio ferrireducens ATCC 51996,10.1128/AEM.67.7.3275-3279.2001,microorganism,,,,2001,strain
+Geobacter metallireducens GS-15,10.1038/330252a0,microorganism,,,,1987,strain
+Lactobacillus casei subsp. casei,10.1002/jctb.3702,microorganism,,,,2012,strain
+Magnetospirillum magnetotacticum MS-1,10.1371/journal.pone.0127481,microorganism,,,,Publication year not found,strain
+Marinobacter pelagius RS 11,10.1186/1475-2859-11-86,microorganism,sea cost in India,,,2012,strain
+Paracoccus denitrificans DSM 413T,10.1002/bit.22801,microorganism,,,,2010,strain
+Pichia jadinii UOFS Y-0520,10.1016/j.hydromet.2006.03.019,microorganism,,,,2006,strain
+Pichia jadinii UOFS Y-0156,10.1016/j.hydromet.2006.03.019,microorganism,,,,2006,strain
+Plectonema boryanum UTEX 485,10.1021/la052652c,microorganism,,,,2006,strain
+Plectonema boryanum UTEX 485,10.1021/es061040r,microorganism,,,"cysteine, methionine",2006,strain
+Plectonema boryanum UTEX 485,doi.org/10.1021/la060873s,microorganism,,,,2006,strain
+Pseudomonas aeruginosa SNT1,10.3923/biotech.2008.299.304,microorganism,,,,2008,strain
+Pseudomonas putida DSM 6125,10.1002/bit.22801,microorganism,,,,2010,strain
+Pseudomonas stutzeri AG259,10.1073/pnas.96.24.13611,microorganism,,,metal efflux and metal binding,1999,strain
+Pyrobaculum islandicum DSM 4184,10.1128/AEM.67.7.3275-3279.2001,microorganism,,,,2001,strain
+Pyrococcus furiosus DSM 3638,10.1128/AEM.67.7.3275-3279.2001,microorganism,,,,2001,strain
+Saccharomyces cerevisiae MTCC 2918,10.1016/j.jbiotec.2013.11.017,microorganism,,,,2014,strain
+Shewanella algae ATCC 51181,10.1016/j.electacta.2007.02.073,microorganism,,,hydrogenases,2007,strain
+Shewanella algae ATCC 51181,10.1016/j.jbiotec.2006.11.014,microorganism,,,,2007,strain
+Shewanella algae strain BRY ATCC 51181,10.1128/AEM.67.7.3275-3279.2001,microorganism,,,,2001,strain
+Shewanella loihica PV-4,10.1039/C7EN01167A ,microorganism,,"Shewanella loihica PV-4, belonging to the same genus as Shewanella oneidensis MR-1 with c-type cytochromes present in its outer membranes for extracellular metal reduction",,Error fetching data,strain
+Shewanella loihica PV-4,10.1016/j.jscs.2018.02.002,microorganism,,,extracellular electron transfer,2018,strain
+Shewanella oneidensis MR-1,10.1002/bit.24856,microorganism,,,"outer membrane c-type cytochromes, MtrC and OmcA",2013,strain
+Shewanella oneidensis MR-1,10.1016/j.watres.2017.08.055,microorganism,,,NADH dehydrogenase and hydrogenase,2017,strain
+Shewanella oneidensis MR-1,10.1016/j.envres.2020.110196,microorganism,,,NADH dehydrogenases and hydrogenases,2020,strain
+Shewanella oneidensis MR-1,10.1016/j.actbio.2011.01.023,microorganism,,,,2011,strain
+Shewanella oneidensis MR-1,10.1039/C8TA01318G,microorganism,,,hydrogenases,Publication year not found,strain
+Shewanella oneidensis MR-1,10.1021/es2019324,microorganism,,,,2011,strain
+Shewanella oneidensis MR-1,10.1038/srep03307,microorganism,,,,Publication year not found,strain
+Shewanella oneidensis MR-1,10.1111/j.1462-2920.2004.00696.x,microorganism,,,,Error fetching data,strain
+Solidesulfovibrio fructosivorans JJ,10.1128/AEM.02538-07,microorganism,,"Three hydrogenases (periplasmic NiFe hydrogenase [23] and Fe hydrogenase [1] and a cytoplasmic NADP-reducing hydrogenase [18]) have been found in Desulfovibrio fructosivorans, together with a recently identified fourth hydrogenase (2), cytoplasmic membrane-bound NiFe hydrogenase (M. Rousset, unpublished data).",cytoplasmic membrane-bound hydrogenase,2008,strain
+Thermotoga maritima DSM 3109,10.1128/AEM.67.7.3275-3279.2001,microorganism,,,,2001,strain
+Verticillium luteoalbum DSM 63545,10.1016/j.hydromet.2006.03.019,microorganism,,,,2006,strain
+Yarrowia lipolytica NCIM 3589,10.1016/j.matlet.2009.02.042,microorganism,,,,2009,strain
+Yarrowia lipolytica NCIM 3589,10.1016/j.colsurfb.2009.07.040,microorganism,,,,2009,strain
+Acidithiobacillus ferrooxidans ATCC 23270,10.1016/j.enzmictec.2016.09.005,microorganism,,acidophilic bacterial strain,,2016,strain
+Acidithiobacillus thiooxidans ATCC 19703,10.1016/j.enzmictec.2016.09.005,microorganism,,acidophilic bacterial strains,,2016,strain
+Acidithiobacillus caldus strain ATCC 51756,10.1016/j.enzmictec.2016.09.005,microorganism,,acidophilic bacterial strains,,2016,strain
+Acidithiobacillus ferrooxidans ATCC 23270,10.3390/min9030163,microorganism,,"it can continuously produce leaching agents when it obtains energy by oxidizing elemental sulphur, ferrous iron, and metal sulphide ores. A. ferrooxidans has also been shown to intracellularly produce magnetite nanoparticles",,Publication year not found,strain
+Acidithiobacillus thiooxidans ATCC 19703,10.3389/fmicb.2018.00234,microorganism,,,,Publication year not found,strain
+Acidocella aromatica PFBC,10.3390/min8030081,microorganism,,['Fe(III)-reducing heterotrophic bacterium'],Formate dehydrogenase,Publication year not found,strain
+Alcaligenes faecalis se03,10.3390/ijms19092799,microorganism,"['bacteriumalcaligenes faecalisse03, which was isolated from the gut of the larvae of the herbivorous insectmonochamus alternatus(coleoptera: cerambycidae)']","['to determine the selenite tolerance of the se03 isolate, bacterial cells were grown in yep mediumwith different concentrations of selenite (0�?00 mm). minimum inhibitory concentration (mic) assaysdemonstrated that strain se03 had an extremely high tolerance to selenite; it was able to grow andproduce se0in the presence of selenite concentrations of up to 120 mm. this indicates thata. faecalisse03 has a higher level of resistance to selenite than that reported for some other bacteria suchasburkholderia fungorum(5 mm) [10] andazoarcussp. cib (8 mm) [19], and it is similar to otherhighly selenite-tolerant strains, includingvibrio natriegens(100 mm) [12] andpseudomonas moraviensis(120 mm)']",sulfite reductase and thioredoxin reductase,Publication year not found,strain
+Aeromonas hydrophila MTCC-1739,10.1016/j.saa.2012.01.006,microorganism,,,,2012,strain
+Aspergillus ochraceus 6436,10.1021/la901024p,microorganism,,,,2009,strain
+Azospirillum brasilense Sp7 ,10.1007/s00248-013-0329-6,microorganism,,,azospirilla,2014,strain
+Azospirillum brasilense Sp245,10.1007/s00248-013-0329-6,microorganism,,,azospirilla,2014,strain
+Azospirillum thiophilum VKM B-2513,10.1016/j.saa.2017.11.050,microorganism,,,,2018,strain
+Bacillus anthracis PS2010,10.1007/s13213-012-0438-3,microorganism,"['The bacterial isolates used in this study were isolated previously from locations in Egypt polluted with heavy metals. Enterobacter sp. (accession no. GQ360072.1, GQ478272.1, GQ478258.1) and Bacillus anthracis PS2010 (assigned accession No. HQ856038) were isolated from a lathe workshop and industrial waste water, respectively. ']",,,2012,strain
+Bacillus benzeovorans NCIMB 12555,10.1007/s11051-015-3067-5,microorganism,,,,2015,strain
+Bacillus cereus CM100B,10.1186/1475-2859-9-52,microorganism,"['he strain cm100b was isolated from coalmine soil(coal mines located in asansol, west bengal, india)']",,,2010,strain
+Bacillus cereus PGN1,10.1016/j.colsurfb.2009.07.016,microorganism,"['effluent samples were collected from electroplating industriesin madurai, tamil nadu, india.']",['two of themshowed hyper resistance to metals and their minimal inhibitoryconcentration (mic) of metal ions'],,2009,strain
+Bacillus cereus CC-1,10.1021/acssuschemeng.7b04321,microorganism,"['bacilluscereus cc-1 (cicc 24251) and lysinibacillus sp. zym-1 (cgmcc 1.15346), were isolated from marine sediments']",,"nitrite reductase, sulfite reductase, and fumarate reductase",2018,strain
+Bacillus licheniformis atcc 11946,10.1002/bio.3980,microorganism,,,,2021,strain
+Bacillus megaterium B-14308,10.1557/jmr.2012.317,microorganism,,,,2012,strain
+Bacillus megaterium Y-4,10.1016/j.watres.2020.116612,microorganism,[' sludge of electronic waste plant'],['capable of aerobic denitrification'],hydrogenase,2021,strain
+Bacillus megaterium Y-4,10.1016/j.chemosphere.2019.01.011,microorganism,,,hydrogenase,2019,strain
+Stenotrophomonas maltophilia SEITE02,10.1111/1751-7915.12374,microorganism,,,,2016,strain
+Bacillus mycoides SeITE01,10.1111/1751-7915.12374,microorganism,,,,2016,strain
+Bacillus paramycoides SP3,10.1016/j.envpol.2021.117519,microorganism,"['a native strain of bacillus paramycoides isolated from the leachate of coal mine overburden rocks', 'samples of leachate water generated from the overburden of the coal mining fields of tirap colliery (27�?7�?5鈥测€瞡, 95�?6�?8鈥测€瞖), assam, ne india,']",['sp3 exhibited the highest degree of tolerance against selenite and was sub-sequently selected for further analyses.'],,2021,strain
+Bacillus safensis JG-B5T,10.1016/j.jhazmat.2019.121146,microorganism,"['the bacteria strain bacillus safensisjg-b5t, isolated from soil in a uranium mining waste pile']",,"succinate dehydrogenase flavoprotein, the succinate dehydrogenase iron-sulfur subunit, cytochrome aa3 quinol oxidase subunits, cytochrome ubiquinol oxidase subunit I, ubiquinol-cytochrome c reductase iron-sulfur subunit, cytochrome d ubiquinol oxidase subunit II",2020,strain
+Bacillus subtilis 168,10.3103/s0891416817040103,microorganism,,,,2017,strain
+Burkholderia fungorum 95,10.1016/j.nbt.2016.10.002,microorganism,"['b. fungorumdbt1waspreviously isolated from an oil refinery drainage,while b. fungorum95hasbeenenriched from inner tissues of hybrid poplarsgrown in a soilcontaminated by polycyclic aromatic hydrocarbons.']","['mic assay demonstrated that both strains are resistant to selenite up to 5 mm, while complete inhibition of growth occurred at 7.5 mm seo32-.']","Glutathione, Free thiols and thiol groups of proteins",2017,strain
+Burkholderia fungorum DBT1,10.1016/j.nbt.2016.10.002,microorganism,"['b. fungorumdbt1waspreviously isolated from an oil refinery drainage,while b. fungorum95hasbeenenriched from inner tissues of hybrid poplarsgrown in a soilcontaminated by polycyclic aromatic hydrocarbons.']","['mic assay demonstrated that both strains are resistant to selenite up to 5 mm, while complete inhibition of growth occurred at 7.5 mm seo32-.']","Glutathione, Free thiols and thiol groups of proteins",2017,strain
+Citrobacter braakii ATCC 6750,10.1007/s00253-011-3329-9,microorganism,,,,2011,strain
+Clostridium pasteurianum BC1,10.1016/j.chemosphere.2018.02.079,microorganism,,,,2018,strain
+Clostridium pasteurianum BC1,10.1002/elan.201700530,microorganism,,,,2018,strain
+Cupriavidus necator ATCC 43291,10.1039/b918351p,microorganism,,,,2009,strain
+Cupriavidus necator DSM 428,10.1016/j.colsurfb.2011.03.014,microorganism,,,,2011,strain
+Deinococcus radiodurans R1,10.2147/ijn.s119618,microorganism,,,,Publication year not found,strain
+Deinococcus radiodurans R1,10.2147/ijn.s72888,microorganism,,,,Publication year not found,strain
+Desulfosporosinus meridiei DSM13257,10.1016/j.cej.2021.129723,microorganism,,,,2021,strain
+Desulfovibrio desulfuricans NCIMB 8307,10.1007/s11051-015-3067-5,microorganism,,,formate dehydrogenase,2015,strain
+Desulfovibrio desulfuricans NCIMB 8307,10.1016/j.apcatb.2013.04.022,microorganism,,,formate dehydrogenase,2013,strain
+Desulfovibrio vulgaris Hildenborough,10.1002/celc.201801086,microorganism,,,,2018,strain
+Enterococcus faecalis ATCC 29212,10.1016/j.jtemb.2016.09.003,microorganism,,,,2017,strain
+Erwinia herbicola MTCC 3609,10.1021/ie5020052,microorganism,,,NADH-dependent reductase or NAD-linked dehydrogenases,2014,strain
+Escherichia coli 116AR,10.1039/c4sc00138a,microorganism,,['nano-ag could be produced by culturing the silver-resistant116are. colistrain in medium supplemented with highconcentrations of agno3'],nitrate reductase c-type cytochrome subunit NapC,Publication year not found,strain
+Escherichia coli K12,10.1002/jbm.a.36347,microorganism,,"['in the staphylococcus aureus experiment (figure 5b), the results showed that concentrations of sodium selenite higher than 1 mm inhibited the growth of the bacteria, and bacteria became tolerant and started to growafter 8 hours. on the one hand, concentrations lower than 1 mm showed no effect on the bacteria growth', 'in the escherichia coli experiments (figure 5c), the results showed that all of the sodium selenite concentrations inhibited bacteria growth. however, after 11 hours, concentrations of 1.2 mm and below allowed bacteria to grow, since they became tolerant to the selenium precurso', 'for pseudomonas aeruginosa experiments (figure 5d), all concentrations of sodium selenite inhibited the normal bacterial growth, but bacteria become tolerant after 24 hour']",,2018,strain
+Escherichia coli ATCC35218,10.1016/j.cej.2021.130726,microorganism,,,,2021,strain
+Escherichia coli BW25113,10.3390/microorganisms8050631,microorganism,,,cysteine desulfhydrase,Publication year not found,strain
+Escherichia coli DH5α,10.1016/j.elecom.2007.01.007,microorganism,,,hemoglobin and other proteins,2007,strain
+Escherichia coli K12,10.3103/s0891416817040103,microorganism,,,,2017,strain
+Escherichia coli MC4100,10.3389/fenrg.2019.00066,microorganism,,,,Publication year not found,strain
+Escherichia coli MC4100,10.1021/la204495z,microorganism,,,,2012,strain
+Geobacter metallireducens GS-15,10.1039/c9en00339h,microorganism,"['the bacterium strain was obtained from the farmland soils aroundbeijing, which was identified asp. agglomeransby 16s rdna method']",,,Publication year not found,strain
+Geobacter sulfurreducens PCA,10.1039/c9en00339h,microorganism,"['the bacterium strain was obtained from the farmland soils aroundbeijing, which was identified asp. agglomeransby 16s rdna method']",,,Publication year not found,strain
+Geobacter sulfurreducens PCA,10.1021/sc4000785,microorganism,,," c-type cytochromes GSU1062, GSU2513, GSU2808, GSU2934, GSU3107, OmcH, OmcM, PpcA, and PpcD",2013,strain
+Halococcus salifodinae BK3,10.1007/s00792-013-0563-3,microorganism,,,NADH-dependent nitrate reductase,2013,strain
+Haloferax alexandrinus GUSF-1,10.1080/01490451.2021.1954730,microorganism,,,,2021,strain
+Lactobacillus caseiatcc ATCC 393,10.1039/d0na00984a,microorganism,,"['among the microorganisms able toresist se toxicity by biologically converting se oxyanions to theless toxic se(0), there are certain bacteria that, in the process ofse-anion reduction, synthesize nanoparticles of elemental se.']",,Publication year not found,strain
+Lactobacillus paracasei HM1,10.1016/j.sjbs.2021.07.059,microorganism,['isolation of lab from human breast milk'],,,2021,strain
+Lactobacillus paracasei LB3,10.1016/j.colsurfa.2018.05.069,microorganism,"['the bacterial strain wasisolated from the dairyproducts (dairy cooperative in drzycim, poland)']",, carboxyl and amid groups which may derive from bacterial proteins,2018,strain
+Lactobacillus plantarum TA4,10.1186/s12934-020-1279-6,microorganism,"['a zinc-tolerant probiotic strain ta4, which was isolated from local fermented food']",['the strong ability of zinc-tolerant probiotic of l. plantarum strain ta4 to tolerate high zn2+ concentra-tion and to produce zno nps highlights the unique properties of these bacteria as a natural microbial cell nanofac-tory for a more sustainable and eco-friendly practice of zno nps biosynthesis.']," –COOH, O–H, N–H, and P=O, P–O functional groups",2020,strain
+Lactococcus lactis NZ9000,10.3389/fmicb.2019.01632,microorganism,,,,Publication year not found,strain
+Lysinibacillus sphaericus CBAM5,10.3390/ma11091587,microorganism,"['Sampling was carried out in the exploitation territory of the company Mineros S.A., which specializes in alluvial gold mining in the Nechi River in the department of Antioquia, Colombia.']",,,Publication year not found,strain
+Lysinibacillus sphaericus SH72,10.1038/s41598-020-80450-7,microorganism,"['a strain of l-cysteine desulfurizing bacteria lysinibacillus sphaericus sh72 was previously isolated from marine sediments from beidaihe, china']",,cysteine desulfhydrase ,Publication year not found,strain
+Magnetospirillum gryphiswaldense MSR-1,10.1039/d0nr02189j,microorganism,,,tellurite reductase,Publication year not found,strain
+Magnetospirillum magneticum AMB-1,10.1007/s11434-009-0333-x,microorganism,,,,2010,strain
+Magnusio mycesingens LH-F1,10.1016/j.colsurfa.2016.02.033,microorganism,"['theyeaststrain,magnusiomycesingenslh-f1(cgmccno.10367),wasisolatedpreviouslyfromtheseamudofaharborindustrialzoneindalian,china,']",,,2016,strain
+Methylococcus capsulatus OB3b,10.1128/aem.01379-19,microorganism,,,glutathione (GSH) and GSH reductase,2019,strain
+Methylophilus quaylei  MT ,10.1007/s12668-020-00780-8,microorganism,,,methanol dehydrogenase,2020,strain
+Ochrobactrum anthropi TI-2,10.1007/s00253-019-10160-2,microorganism,,,,2019,strain
+Ochrobactrum anthropi TI-3,10.1007/s00253-019-10160-2,microorganism,,,,2019,strain
+Proteus mirabilis PTCC 1710,10.1166/jbn.2009.1029,microorganism,"['the bacterial strain was isolated during a screening pro-gram from photographic waste in tehran, iran']",,,2009,strain
+Providencia rettgeri HF16-A,10.1016/j.jhazmat.2020.124690,microorganism,,, sulfite reductase,2021,strain
+Pseudomonas aeruginosa ATCC 27853,10.1007/s11274-020-02917-z,microorganism,,,,2020,strain
+Pseudomonas aeruginosa CI109,10.1166/jnn.2017.13920,microorganism,,,,2017,strain
+Pseudomonas fluorescence OS8,10.1049/mnl.2016.0065,microorganism,,,membrane and surface respiratory enzymes ,2016,strain
+Pseudomonas fragi GC01,10.3389/fmicb.2019.01866,microorganism,,,,Publication year not found,strain
+Pseudomonas pseudoalcaligenes Te,10.1049/iet-nbt.2018.5137,microorganism,,,,2018,strain
+Pseudomonas putida ATCC 12633,10.1039/b918351p,microorganism,,,,2009,strain
+Pseudomonas putida KT2440,10.1049/mnl.2016.0065,microorganism,,,membrane and surface respiratory enzymes ,2016,strain
+Pseudomonas stutzeri KDP_M2,10.1007/s10876-020-01793-9,microorganism,,,,2021,strain
+Pseudomonas stutzeri 273,10.1016/j.jhazmat.2021.126102,microorganism,['sediments in the east china sea'],"pseudomonas stutzeri 273 (pstd) evolved a novel cysteine desulfurase activity, and it was capable of catalyzing the production of h2s from cysteine",threonine dehydratase,2021,strain
+Pseudomonas stutzeri NT-I,10.1007/s00253-019-10160-2,microorganism,,,,2019,strain
+Pseudomonas stutzeri TS44,10.1016/j.jhazmat.2018.11.092,microorganism,,,glutathione reductase GorA,2019,strain
+Pseudomonas stutzeri TS44,10.1016/j.jhazmat.2018.11.092,microorganism,,,reduced glutathione,2019,strain
+Pseudopediastrum boryanum (Turpin) E. Hegewald,10.1007/s13762-019-02315-5,microorganism,['pseudopediastrum boryanum was isolated from samples collected from various freshwater deposits in ankara (tur-key).'],,,2019,strain
+Rahnella aquatilis HX2,10.1007/s00253-018-9060-z,microorganism,['rahnella aquatilishx2 (cgmcc no.1896) was previouslyisolated from vineyard soil in beijing by guo et al.'],['rahnella aquatilishx2 (proteobacteria) shows tolerance to selenium (se'],,2018,strain
+Rhodococcus aetherivorans BCP1,10.1016/j.nbt.2017.11.002,microorganism,,"['the present study demonstrates the high resistance of bcp1 towardsseo32-micse= 500 mm), as well as its proficiency in bioconvertingthese oxyanions.']",,2018,strain
+Rhodococcus NCIM 2891,10.1016/j.saa.2014.10.003,microorganism,,,NADH-dependant nitrate reductase,2015,strain
+Rhodopseudomonas palustris TN110,10.1016/j.chemosphere.2019.02.051,microorganism,['r. palustris tn110 was previously isolated from a saline paddy field in 93 southern thailand'],,cysteine desulfhydrase,2019,strain
+Saccharomyces cerevisiae Meyen ex Hansen,10.1016/j.procbio.2015.10.005,microorganism,,,,2015,strain
+Saccharomyces cerevisiae BY4742,10.1021/nn305346a,microorganism,,,glutathione metabolic pathway,2013,strain
+Pseudomonas aeruginosa ATCC 27853,10.1002/jbm.a.36347,microorganism,,"['in the staphylococcus aureus experiment (figure 5b), the results showed that concentrations of sodium selenite higher than 1 mm inhibited the growth of the bacteria, and bacteria became tolerant and started to growafter 8 hours. on the one hand, concentrations lower than 1 mm showed no effect on the bacteria growth', 'in the escherichia coli experiments (figure 5c), the results showed that all of the sodium selenite concentrations inhibited bacteria growth. however, after 11 hours, concentrations of 1.2 mm and below allowed bacteria to grow, since they became tolerant to the selenium precurso', 'for pseudomonas aeruginosa experiments (figure 5d), all concentrations of sodium selenite inhibited the normal bacterial growth, but bacteria become tolerant after 24 hour']",,2018,strain
+Shewanella algae ATCC 51181,10.1263/jbb.103.568,microorganism,,,,2007,strain
+Shewanella algae BRY,10.1039/c5ra11090d,microorganism,,['iron-reducing'],,Publication year not found,strain
+Shewanella baltica GUSDZ9,10.1016/j.ecoenv.2018.08.111,microorganism,"['estuarine surface water was collected from the zuari estuary goa,india ', 'shewanella baltica strain gudsz9 from zuari estuary goa, india,']","['acterial isolates from zuari estuary are resistant totellurite, which may be due to exposure of these bacterial isolates totellurite']",,2018,strain
+Shewanella denitrificans OS217,10.1128/aem.00663-16,microorganism,,,multicopper oxidase enzymes,2016,strain
+Shewanella loihica PV-4,10.1016/j.jhazmat.2017.12.070,microorganism,,"Though belonging to the same genus with the presence of c-type cytochromes in outer membranes for metal reduction extracellularly, Shewanella loihica PV-4 exhibits widely variable in genetic and physiological features [22]. It can tolerate to heavy metal ions such as chromium and vanadium and reduce them successfully",cytochrome c,2018,strain
+Shewanella loihica PV-4,10.1128/aem.00663-16,microorganism,,,multicopper oxidase enzymes,2016,strain
+Shewanella oneidensis MR-1,10.1371/journal.pbio.0040268,microorganism,,,MtrC and OmcA ,Publication year not found,strain
+Shewanella oneidensis MR-1,10.1021/acssynbio.8b00218,microorganism,,['electroactive bacteria'],"MtrC, and soluble redox shuttles (flavins)",2018,strain
+Shewanella oneidensis MR-1,10.1080/09593330902984751,microorganism,,,,2009,strain
+Shewanella oneidensis MR-1,10.1016/j.gca.2008.07.016,microorganism,,,MtrC and OmcA ,2008,strain
+Shewanella oneidensis MR-1,10.1177/0885328216646910,microorganism,,,,2016,strain
+Shewanella oneidensis MR-1,10.1016/j.biortech.2018.08.092,microorganism,,,,2018,strain
+Shewanella oneidensis MR-1,10.1016/j.enzmictec.2016.04.002,microorganism,,['dissimilatory metal reducing bacterium'],,2016,strain
+Shewanella oneidensis MR-1,10.1016/j.powtec.2010.09.004,microorganism,,,"MtrC, and soluble redox shuttles (flavins)",2011,strain
+Shewanella oneidensis MR-1,10.1128/aem.00450-09,microorganism,,,arsenate reductase,2009,strain
+Shewanella oneidensis MR-1,10.1128/aem.00663-16,microorganism,,,multicopper oxidase enzymes,2016,strain
+Shewanella putrefaciens 200,10.1128/aem.00663-16,microorganism,,,multicopper oxidase enzymes,2016,strain
+Shewanella putrefaciens CN-32,10.1128/aem.00663-16,microorganism,,,multicopper oxidase enzymes,2016,strain
+Shewanella putrefaciens CN-32,10.1016/j.chemgeo.2016.06.006,microorganism,"['ios samples were collected during the spring of 2007 from acircumneutral-ph wetland located on the property of the canadian', 'nuclear laboratories (cnl) in chalk river, ontario, canada']",,,2016,strain
+Shewanella putrefaciens CN-32,10.1128/aem.00450-09,microorganism,,, arsenate reductase,2009,strain
+Shinella zoogloeoides PQ7,10.3390/w12072065,microorganism,,,,Publication year not found,strain
+Staphylococcus aureus  subsp. aureus Rosenbach,10.1002/jbm.a.36347,microorganism,,"['in the staphylococcus aureus experiment (figure 5b), the results showed that concentrations of sodium selenite higher than 1 mm inhibited the growth of the bacteria, and bacteria became tolerant and started to growafter 8 hours. on the one hand, concentrations lower than 1 mm showed no effect on the bacteria growth', 'in the escherichia coli experiments (figure 5c), the results showed that all of the sodium selenite concentrations inhibited bacteria growth. however, after 11 hours, concentrations of 1.2 mm and below allowed bacteria to grow, since they became tolerant to the selenium precurso', 'for pseudomonas aeruginosa experiments (figure 5d), all concentrations of sodium selenite inhibited the normal bacterial growth, but bacteria become tolerant after 24 hour']",,2018,strain
+Staphylococcus aureus CMCC 26003 ,10.1039/c9ra07892d,microorganism,,,,Publication year not found,strain
+Staphylococcus sciuri DSM 20345,10.1016/j.colsurfb.2011.03.014,microorganism,,,,2011,strain
+Stenotrophomonas bentonitica BII-R7,10.1016/j.jhazmat.2021.126150,microorganism,,,glutathione reductase,2021,strain
+Stenotrophomonas maltophilia AuRed02,10.1063/1.3141519,microorganism,,,NADPH-dependent reductase enzyme,2009,strain
+Stenotrophomonas maltophilia SEITE02,10.1111/1751-7915.13260,microorganism,,,,2018,strain
+Stenotrophomonas maltophilia TI-1,10.1007/s00253-019-10160-2,microorganism,,,,2019,strain
+Thermus scotoductus SA-01,10.1007/s13404-014-0147-8,microorganism,,,"ABC transporter, peptide-binding protein",2014,strain
+Trametes versicolor 50001,10.1016/j.jbiotec.2018.08.004,microorganism,,,,2018,strain
+Vibrio natriegens ATCC14048,10.1038/s41598-017-16252-1,microorganism,,"['these data reveal that v. natriegenspossesses a level of resistance to selenite much higher than that described for other bacteria (table 1), even those widely used in environmental applications, e.g. p. putida kt244048, and close to that reported for highly tolerant strains such pseudomonas moraviensis49 or comamonas testosteroni s44']",,Publication year not found,strain
+Zooglea ramigera MTCC 3547,10.1016/j.powtec.2013.03.050,microorganism,,,,2013,strain
+Shewanella oneidensis MR-1,10.3103/S0891416818040092,microorganism,,,,2018,strain
+Serratia nematodiphila CAA,10.1007/s13204-012-0138-0,microorganism,chemical company wastewater,"S. nematodiphila (CAA) was a Gram-positive, rod-shaped and nonmotile bacteria",,2013,strain
+Shewanella oneidensis MR-1,10.1016/j.jhazmat.2015.02.009,microorganism,,"The genus Shewanella is an important kind of dissimilatory metal reducing bacteria (DMRB), known as its special anaerobic respiratory capacity [6]. Shewanella is found widely distributing in the wastewater and has been intensively used for the bioremediation of environmental contaminants [7]. Recently, the special metal reducing ability of Shewanella species have been utilized to produce and assemble various of metal nanomaterials such as Pd, Pt, Au, Ag, and even alloy",the reduction of thiosulfate is occurred in the periplasm of S. oneidensis MR-1 and then the produced S2− precipitates Zn2+ as ZnS nanocrystals extracellularly.,2015,strain
+Chlamydomonas reinhardtii UTEX 90,10.1007/s00253-012-4636-5,microorganism,,,Cysteine desulfhydrase,2013,strain
+Cyanidioschyzon merolae 10D,10.1007/s00253-012-4636-5,microorganism,,,Cysteine desulfhydrase,2013,strain
+Synechococcus leopoliensis UTEX 2434,10.1007/s00253-012-4636-5,microorganism,,,Cysteine desulfhydrase,2013,strain
+Pseudomonas aeruginosa BS01,10.1002/jctb.3934,microorganism,"petroleum-contaminated soil in Jalgaon, Maharashtra, India.",,rhamnolipid,2013,strain
+Phanerochaete chrysosporium BKMF-1767,10.1016/j.jhazmat.2020.123161,microorganism,,, carboxyl group ,2020,strain
+Neurospora crassa N150,10.1016/j.colsurfb.2010.10.035,microorganism,,,,2011,strain
+Escherichia coli DH5α,10.1016/j.jechem.2023.05.036,microorganism,,,,2023,strain
+Cupriavidus necator H16,10.1002/bit.23293,microorganism,,,,2012,strain
+Escherichia coli MC4100,10.1098/rsif.2012.0003,microorganism,,,,2012,strain
+Exiguobacterium aestuarii SBG4 MH185868,10.1080/17518253.2019.1687762,microorganism,"Marine water samples were collected from Rushikonda Beach, Vishakhapatnam, Andhra Pradesh, India",,,2019,strain
+Escherichia coli MC4100,10.1038/s41598-019-40312-3,microorganism,,,,Publication year not found,strain
+Shewanella oneidensis MR-1,10.1002/jctb.6150,microorganism,,,,2019,strain
+Rhodopseudomonas palustris KRPR01,10.1002/masy.202100378,microorganism,,,,2022,strain
+Rhodopseudomonas palustris KRPR02,10.1002/masy.202100378,microorganism,,,,2022,strain
+Shewanella oneidensis MR-1,10.1007/s11356-016-8276-7,microorganism,,,Quinone compounds,2017,strain
+Pseudomonas aeruginosa OG1,10.1007/s12223-023-01100-9,microorganism,,,,Publication year not found,strain
+Bacillus benzeovorans NCIMB 12555,10.1038/s41598-019-40312-3,microorganism,,,,Publication year not found,strain
+Shewanella oneidensis MR-1,10.1126/sciadv.1600858,microorganism,,,"membrane cytochromes, flavin",2016,strain
+Shewanella oneidensis MR-1,10.1088/1361-6528/aaf2a6,microorganism,,,,2019,strain
+Acinetobacter sp. SW30,10.1007/s12088-016-0598-0,microorganism,"['acinetobactersp. sw 30 isolated from fresh activatedsewage sludge,']",,,2016,species
+Actinobacter sp.,10.1039/b719528a,microorganism,['the aerobic bacteriumactinobactersp. was isolated asa contaminant from a flask containing potassium ferrocynideand potassium ferricyn'],,,2008,species
+Aeromonas veronii,10.1049/iet-nbt.2017.0205,microorganism," swamp wetland of Sunderban, West Bengal, India",,,2018,species
+Anabaena sp. PCC7120,10.1134/s0026261716010094,microorganism,,,,2016,species
+Aspergillus flavus,10.1016/j.matlet.2006.07.042,microorganism,,,silver reductase and amino acids,2007,species
+Bacillus licheniformis,10.1016/j.colsurfb.2008.02.018,microorganism,,,nitrate reductase,2008,species
+Bacillus pumilus,10.1166/jnn.2013.7215,microorganism,,,,2013,species
+Bacillus sp.,10.1007/s11051-009-9621-2,microorganism,,,,2009,species
+Bacillus sp. GP,10.1016/j.enzmictec.2018.03.002,microorganism,"['all bacteria were isolated using spread plate technique from themarine sediment, which was taken in the middle of bohai straits.']",,,2018,species
+Bacillus sp. VITSSN01,10.1007/s13213-013-0773-z,microorganism,"['sediment samples were collected at a depth of 20 cm underaseptic conditions from ennore port, chennai, southeasterncoast of india']",,,2014,species
+Burkholderia sp. YN01,10.1111/1758-2229.12733,microorganism,,,,2019,species
+Candida albican,10.1039/c8ce02197j,microorganism,,['these five candida species tolerate a 1.0 mm concentration of the pb-cd mixture.'],,Publication year not found,species
+Candida dubliniensis,10.1039/c8ce02197j,microorganism,,['these five candida species tolerate a 1.0 mm concentration of the pb-cd mixture.'],,Publication year not found,species
+Candida glabrata,10.1039/c8ce02197j,microorganism,,['these five candida species tolerate a 1.0 mm concentration of the pb-cd mixture.'],,Publication year not found,species
+Candida krusei,10.1039/c8ce02197j,microorganism,,['these five candida species tolerate a 1.0 mm concentration of the pb-cd mixture.'],,Publication year not found,species
+Candida parapsilosis,10.1039/c8ce02197j,microorganism,,['these five candida species tolerate a 1.0 mm concentration of the pb-cd mixture.'],,Publication year not found,species
+Citrobacter sp.,10.1016/j.electacta.2020.137640,microorganism,,,,2021,species
+Clostridiaceae sp.,10.1021/acsami.8b18574,microorganism,,,,2019,species
+Clostridium sp.,10.1166/jnn.2018.14869,microorganism,,,,2018,species
+Clostridium sp.,10.1166/jnn.2013.7011,microorganism,,,,2013,species
+Clostridium sp. C8,10.1021/acsami.8b18894,microorganism,,,,2019,species
+Coelastrella sp.,10.1016/j.colsurfb.2012.10.014,microorganism,,,,2013,species
+Desulforibrio caledoiensis,10.1016/j.talanta.2015.09.046,microorganism,"['srb bacteria, desulforibrio caledoiensis, were isolated from marine mud collected from the bohai sea, china. the bacterial cultivation and enumeration methods have been reported in our previous work']",, sulfite reductase ,2016,species
+Desulfovibrio sp.,10.1021/acsami.8b18574,microorganism,,,,2019,species
+Enterobacter sp.,10.1007/s13213-012-0438-3,microorganism,"['source of bacterial isolatesthe bacterial isolates used in this study were isolatedpreviously from locations in egypt polluted with heavy met-als.enterobactersp. (accession no. gq360072.1,gq478272.1, gq478258.1) andbacillus anthracisps2010(assigned accession no. hq856038) were isolated from alathe workshop and industrial waste water, respectively']",,,2012,species
+Epicoccum nigrum,10.1007/s10876-011-0412-4,microorganism,['many samples of soil were collected from andalian gold mine in north-west of iranin sterilized falcon tube'],,,2011,species
+Fusarium oxysporum,10.1016/j.saa.2013.01.002,microorganism,,,,2013,species
+Geobacter sulfurreducens,10.1039/c4nr03004d,microorganism,,,,Publication year not found,species
+Geobacter sulfurreducens,10.1080/09593330902984751,microorganism,,,,2009,species
+Geotoga sp.,10.1021/acsami.8b18574,microorganism,,,,2019,species
+Halobacillus sp. DS2,10.1038/s41598-018-38330-8,microorganism,"a Halobacillus sp. DS2, a strain presenting high resistance to NaCl (3�?2%), acidic pH (1�?) and cadmium (CdCl2 MIC: 1,375 mM) was used for QDs biosynthesis studies. ",,cysteine desulfhydrase,Publication year not found,species
+Idiomarina sp. PR58-8,10.1016/j.enzmictec.2016.08.002,microorganism,"['idiomarinasp.pr58-8wasisolatedinourlaboratorypreviouslybyseshadrietal.[22],fromthesoilsamplesofthebanksofmandoviestuary,goa,india.']","['themini-muminhibitoryconcentration(mic)forsodiumselenite(na2seo3)wasdeterminedbyobservingthegrowthofidiomarinasp.pr58-8invariousconcentrationsofna2seo3,andwasfoundtobe10mm.']",non-protein thiols ,2016,species
+Klebsiella oxytoca,10.1016/j.jallcom.2020.156753,microorganism,,,,2021,species
+Klebsiella oxytoca,10.3390/biomedicines9030323,microorganism,['the microorganismsklebsiella oxytocaused were isolated from the sapropel of lake'],,,Publication year not found,species
+Lactobacillus sp.,10.1016/j.jcis.2009.10.003,microorganism,,,"membrane bound oxidoreductase, laccase",2010,species
+Leishmania sp.,10.1007/s12010-012-9877-3,microorganism,"['protozoa used for synthesis of ag and au nanoparticlesthe protozoa,leishmaniasp., was isolated from the soil and cultivated in rpmi,']",,,2012,species
+Lysinibacillus sp. NOSK,10.1080/01490451.2020.1799264,microorganism,,,,2020,species
+Lysinibacillus sp. WH,10.1038/s41598-020-73217-7,microorganism,"['saline soil samples were collected from an abandoned paddy field in surin, thailand']",,,Publication year not found,species
+Lysinibacillus sp. ZYM-1,10.1021/acssuschemeng.7b04321,microorganism,"['bacilluscereus cc-1 (cicc 24251) and lysinibacillus sp. zym-1 (cgmcc 1.15346), were isolated from marine sediments']",,"nitrite reductase, sulfite reductase, and fumarate reductase",2018,species
+Lysinibacillus sp. ZYM-1,10.1007/s11356-018-2257-y,microorganism,['the strainlysinibacillussp. zym-1 was firstisolated from marine sediments as a selenite reducer'],"['he mic of tellurite intsb media was 5 mm.', 'the tellurite tolerance ofstrain zym-1 was 5 mm, a relatively high value comparedwith those of other bacteria']",tellurite reductases,2018,species
+Marinomonas sp. BSW10506,10.1038/s41598-020-66878-x,microorganism,,, putative NAD(P)H nitroreductase YfkO,Publication year not found,species
+Mucor plumbeus,10.3390/molecules26030623,microorganism,,,,Publication year not found,species
+Paracoccus sp. ARC7-R13,10.1016/j.margen.2019.100694,microorganism,,,"silver exporting P-type ATPase (SilP), alkaline phosphatase, nitroreductase, thioredoxin reductase, NADPH dehydrogenase and glutathione peroxidase",2020,species
+Pedobacter sp. UYP1,10.1186/s12934-021-01531-4,microorganism,,,,Publication year not found,species
+Picochlorum sp.,10.1007/s12210-014-0341-x,microorganism,"['the alga strainpicochlorumsp. was obtained fromsouthern company for fish farming, djerba, tunisia. itwas grown photoautotrophically to a concentration ofaround 2 g l-1in walne鈥檚 culture medium']",,,2014,species
+Proteiniphilum sp.,10.1021/acsami.8b18574,microorganism,,,,2019,species
+Pantoea agglomerans,10.1016/j.materresbull.2018.11.014,microorganism,selenite-reducing bacterium,,extracellular proteins,2019,species
+Phormidium willei,10.1016/j.colsurfb.2012.10.014,microorganism,,,,2013,species
+Pseudokirchneriella subcapitata,10.1021/sc500105n,microorganism,,,,2014,species
+Pseudomonas aeruginosa,10.1039/d0ma00105h,microorganism,"['ulture conditionspseudomonas aeruginosawas recovered from microbial biotech-nology and downstream processing laboratory, indian instituteof technology, kharagpur, india,']",, L-cysteine desulfhydrase enzyme,Publication year not found,species
+Pseudomonas aeruginosa,10.1007/s10895-021-02769-2,microorganism,['pseudomonas aeruginosa isolated from a dye factory'],"['in this report, the bacterial isolate pseudomonas aerugi-nosa, that could tolerate heavy metals viz. mercury, arse-nic, cadmium and lead, was studied to determine its ability to synthesize heavy metal sulfide nanoparticles']",,2021,species
+Pseudomonas sp. RB ,10.1007/s00253-019-10160-2,microorganism,,,,2019,species
+Pseudomonas sp. T34,10.1080/14686996.2021.1927175,microorganism,,['a mn2+-oxidizing bacterium pseudomonas sp. t34'],,2021,species
+Raoultella sp. strain X13,10.1007/s13205-019-1649-0,microorganism,,,cysteine desulfhydrases,2019,species
+Ralstonia eutropha,10.1007/s00449-015-1413-8,microorganism,,,,2015,species
+Rhizopus oryzae,10.1021/nn301502s,microorganism,,, metal reductases,2012,species
+Rhizopus oryzae,10.1021/la900585p,microorganism,,, metal reductases,2009,species
+Rhodobacter sphaeroides,10.1007/s11671-009-9303-0,microorganism,,,,2009,species
+Rhodopseudomonas capsulata,10.1016/j.matlet.2007.01.018,microorganism,,,secreted NADH- and NADH-dependent enzymes,2007,species
+Rhodopseudomonas palustris,10.1016/j.colsurfb.2008.12.025,microorganism,,,cysteine desulfhydrase,2009,species
+Rhodosporidium diobovatum,10.1002/btpr.651,microorganism,"['a metal tolerant marine yeast,r. diobovatum,isolated from the indian ocean']",['the culture wasfound to be lead resistant'],enzymes in the purine biosynthesis pathway,2011,species
+Serratia marcescens,10.1049/iet-nbt.2010.0043,microorganism,['freshwater samples from the caspian sea in northern iranwere collected in sterile bottles during the summer of 2008'],,,2012,species
+Shewanella sp.,10.1016/j.apcatb.2008.02.016,microorganism,,,,2008,species
+Shewanella sp. CNZ-1,10.1002/btpr.2727,microorganism,,,,2019,species
+Shewanella sp. HN-41,10.1016/j.ejbt.2021.07.004,microorganism,,,,2021,species
+Shewanella sp. HN-41,10.1073/pnas.0707595104,microorganism,,,arsenate reductase,2007,species
+Shewanella sp. KR-12,10.1007/s11051-015-3309-6,microorganism,['sediment samples were collected from the ke-yariver in hsinchu and thehou-jin river in kaohsi-ung; both rivers contain metal pollutants and industrialeffluent.'],,,2016,species
+Shewanella sp. HN-41,10.1128/aem.00450-09,microorganism,,, arsenate reductase,2009,species
+Shinella sp. WSJ-2,10.1016/j.ibiod.2019.104751,microorganism,"['the sample used for the enrichment culture of te(iv) reducingstrains was collected from a manganese mine in xiangtan, hunan pro-vince, p. r. china']","['strain wsj-2 was alsoresistant to other heavy metals such as as(iii), sb(iii), cu(ii), mn(ii), cd(ii) and se(iv), and the mics for those metals were 3, 1, 3, 100, 0.5 and20 mmol/l, respectively.']",,2019,species
+Sphaerochaeta sp.,10.1021/acsami.8b18574,microorganism,,,,2019,species
+Streptomyces griseus,10.1080/15533174.2011.618484,microorganism,"['in this study, 12streptomycesstrains were isolated fromsongon copper mine.']",,,2012,species
+Streptomyces sp. HC1,10.1007/s10904-020-01486-w,microorganism,['microorganisms were isolated from soil samples'],,,2020,species
+Tetrahymena pyriformis,10.1021/acsami.0c21902,microorganism,,,,2021,species
+Tetrahymena pyriformis,10.1039/c9ta00822e,microorganism,,,,Publication year not found,species
+Thermoanaerobacter sp.,10.1007/s10295-013-1321-3,microorganism,,,,2013,species
+Veillonella atypica,10.1080/09593330902984751,microorganism,,,Glutathione reductase,2009,species
+Arthrobacter nitroguajacolicus,10.1109/TNB.2014.2377232,microorganism,Andaliyan gold mine in north-west of Iran,,,2015,species
+Bacillus selenitireducens,10.1128/AEM.02558-06,microorganism,Mono Lake ,,nitrite reductase or dimethyl sulfoxide reductase,2007,species
+Brevibacterium casei,10.1016/j.colsurfb.2010.02.007,microorganism,dairy industrial waste ,,,2010,species
+Brevibacterium casei,10.1021/cm702727x,microorganism,coast of the Arabian Sea,,,2008,species
+Lyngbya majuscula,10.1007/s10811-008-9343-3,microorganism,"Lyngbya majuscula and Spirulina subsalsa strains were collected from the National Facility for Marine Cyanobacteria, Tiruchirapalli, Tamilnadu, India",,,2009,species
+Phanerochaete Chrysosporium,10.4236/aces.2011.13023,microorganism,Laccase was the dominating enzyme in the case of fungal media for the synthesis of extracellular gold nanoparticles. Ligninase was responsible for the intracellular formation of nanoparticles on the fungal mycelium. ,,Laccase and Ligninase,2011,species
+Rhizoclonium hieroglyphicum,10.1007/s10811-008-9343-3,microorganism,Rhizoclonium hieroglyphicum was isolated locally and raised as unialgal culture in BBM ,,,2009,species
+Rhodobacter capsulatus,10.1007/s00284-007-9007-6,microorganism,,,carotenoid and enzymes,2007,species
+Rhodobacter sphaeroides,10.1007/s10529-006-9063-1,microorganism,,,,2006,species
+Saccharomyces cerevisiae,10.1007/s12274-010-0008-6,microorganism,,,,2010,species
+Saccharomyces cerevisiae,10.1016/j.saa.2004.03.029,microorganism,,,reducing sugars,2005,species
+Shewanella sp. CNZ-1,10.1039/C7RA07438G,microorganism,was isolated from marine sediment,Strain CNZ-1 was proven to be capable of extracellular reducing various N-substituted aromatic compounds due to its good electrochemically activity,,Publication year not found,species
+Shewanella sp. CNZ-1,doi.org/10.1002/btpr.2727,microorganism,,Strain CNZ-1 possesses electrochemical activity and was able to extracellularly reduce various N-substituted aromatic compounds,amides and humic acid-like matters,2019,species
+Shewanella sp. CNZ-1,10.1016/j.scitotenv.2023.167001,microorganism,,,nitrate reductases,2023,species
+Spirulina platensis,10.1007/s10853-008-2745-4,microorganism,Spirulina platensis was collected from a fresh water lake of Vellore in South India,,polypeptide/proteins,2008,species
+Stephanopyxis turris,10.1016/j.algal.2017.10.004,microorganism,,,,2017,species
+Streptomyces sp. LK3,10.1007/s00449-013-0994-3 ,microorganism, sediments of the island of Nicobar at the depth of 1�?00 m by scuba diving,,Nitrate reductase ,Error fetching data,species
+Sulfurospirillum barnesii,10.1128/AEM.02558-06,microorganism,freshwater,,nitrite reductase or dimethyl sulfoxide reductase,2007,species
+Trichoderma harzianum,10.1049/iet-nbt.2017.0105,microorganism,,,,2018,species
+Bacillus badius ,10.1016/j.jddst.2023.104214,microorganism,"Soil samples were collected from the site of the transformer area,Shivaji University, Kolhapur, Maharashtra,",,,2023,species
+Candida albican,10.3390/cryst9020061,microorganism,"isolates from the collection of the Departamento de Microbiología, ENCB-IPN, México.",,biomolecules and sulfhydryl groups,Publication year not found,species
+Candida dubliniensis,10.3390/cryst9020061,microorganism,"isolates from the collection of the Departamento de Microbiología, ENCB-IPN, México.",,biomolecules and sulfhydryl groups,Publication year not found,species
+Candida glabrata,10.3390/cryst9020061,microorganism,"isolates from the collection of the Departamento de Microbiología, ENCB-IPN, México.",,biomolecules and sulfhydryl groups,Publication year not found,species
+Candida krusei,10.3390/cryst9020061,microorganism,"isolates from the collection of the Departamento de Microbiología, ENCB-IPN, México.",,biomolecules and sulfhydryl groups,Publication year not found,species
+Candida parapsilosis,10.3390/cryst9020061,microorganism,"isolates from the collection of the Departamento de Microbiología, ENCB-IPN, México.",,biomolecules and sulfhydryl groups,Publication year not found,species
+Escherichia coli,10.1021/acsbiomaterials.9b01297,microorganism,,,,2020,species
+Fusarium oxysporum,10.1002/smll.200400053,microorganism,,,NADH-dependent enzymes,2005,species

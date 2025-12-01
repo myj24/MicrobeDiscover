@@ -1,0 +1,73 @@
+{
+  "annotation": [
+    {
+      "id": "annotation0",
+      "layerId": "2c9380828e79a65f018e79a678ae0003",
+      "source": "manual",
+      "definition": {
+        "id": "definition23",
+        "children": [],
+        "project": null,
+        "definName": "not relative",
+        "coodx": null,
+        "coody": null,
+        "color": "#F28232",
+        "description": null,
+        "regex": null,
+        "dict": null,
+        "shortcutKey": null,
+        "createDate": null,
+        "createBy": null,
+        "resourcesDefinition": null,
+        "annotatedType": null,
+        "collected": false
+      },
+      "definitionId": "definition23",
+      "annotationType": "textBlock",
+      "presentation": {
+        "fId": "p1t78s0-p1t84s12c9380828e79a65f018e7a55236d08a3",
+        "startPage": "1",
+        "startIndex": "78",
+        "startOffset": 0,
+        "endPage": "1",
+        "endIndex": "84",
+        "endOffset": 1,
+        "color": "#F28232"
+      },
+      "metadata": [],
+      "name": "In-vitro c",
+      "createBy": "",
+      "createDate": null,
+      "deleted": false,
+      "isCollected": false,
+      "content": "In-vitro cytotoxicity of biosynthesized gold nanoparticles against thyroid cancer cell lines ",
+      "collected": false,
+      "resourceId": ""
+    }
+  ],
+  "resource": {
+    "id": "resource0",
+    "projectId": "2c9380828e79a65f018e79a6791f0008",
+    "title": "tjpr.v16i7.9.pdf",
+    "doi": null,
+    "keywords": null,
+    "type": "paper",
+    "authors": null,
+    "url": "http://localhost:8080/resource/pdf/tjpr.v16i7.9.pdf",
+    "source": null,
+    "status": 3,
+    "createBy": null,
+    "userList": [
+      {
+        "resourceId": "2c9380828e79a65f018e79a6ab100014",
+        "userId": "user5",
+        "userName": "anno1",
+        "email": "",
+        "status": 1
+      }
+    ],
+    "rural": "http://service-app:8081http://localhost:8080/resource/pdf/tjpr.v16i7.9.pdf",
+    "previewUrl": "/resource/previewhttp://service-app:8081http://localhost:8080/resource/pdf/tjpr.v16i7.9.pdf"
+  },
+  "annotationRelation": []
+}
